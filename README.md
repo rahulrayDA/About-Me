@@ -3,9 +3,9 @@ Hey there, I’m so glad you’re here!
 Welcome to my little corner of GitHub!  
 I’m passionate about solving complex business problems with data, mastering modern analytics tools, and making operations a *little* less overwhelming (and a lot more insightful). Here, you’ll find:
 
-* 📊 End-to-end data analytics and business intelligence setups
-* 💡 Things I’ve learned while balancing business operations, data modeling, and continuous learning
-* 🌱 Real-world takeaways and resources for anyone navigating analytics and the corporate world
+📊 End-to-end data analytics and business intelligence setups
+💡 Things I’ve learned while balancing business operations, data modeling, and continuous learning
+🌱 Real-world takeaways and resources for anyone navigating analytics and the corporate world
 
 Whether you're here to explore analytics solutions, talk data strategy, or just see how someone else is building their skill set—you’re in the right place! 🤝
 
@@ -39,8 +39,8 @@ You bring the coffee, I’ll bring the insights ☕ 📈
 
 📜 Certifications & Learning:
 
-* 🎓 MBA in Business Analytics, SCM & Logistics
-* 🏅 **PL-300:** Microsoft Certified: Power BI Data Analyst
-* 🏅 **DP-300:** Microsoft Certified: Azure Database Administrator
-* 🏅 **DP-600:** Microsoft Certified: Fabric Analytics Engineer Associate
-* 🏅 **SAP Analytics Cloud Certified Business Analyst
+🎓 **MBA in Business Analytics
+🏅 **PL-300:** Microsoft Certified: Power BI Data Analyst
+🏅 **DP-300:** Microsoft Certified: Azure Database Administrator
+🏅 **DP-600:** Microsoft Certified: Fabric Analytics Engineer Associate
+🏅 **SAP Analytics Cloud Certified Business Analyst
