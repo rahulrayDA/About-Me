@@ -1,4 +1,4 @@
-Hey there, I’m so glad you’re here!
+#Hey there, I’m so glad you’re here!
 
 Welcome to my little corner of GitHub!  
 I’m passionate about solving complex business problems with data, mastering modern analytics tools, and making operations a *little* less overwhelming (and a lot more insightful). Here, you’ll find:
